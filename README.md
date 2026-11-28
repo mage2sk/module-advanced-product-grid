@@ -6,6 +6,8 @@ It is intended for catalog managers and store administrators who update product 
 
 Product page: [Magento 2 Advanced Product Grid](https://kishansavaliya.com/magento-2-advanced-product-grid.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![Advanced Product Grid](docs/screenshots/00-hero.png)
 
 ## Features
@@ -216,7 +218,7 @@ Disabling the module leaves the tables `panth_product_grid_qty_sold` and `panth_
 ## Support
 
 - Product page: [Magento 2 Advanced Product Grid](https://kishansavaliya.com/magento-2-advanced-product-grid.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-advanced-product-grid/issues)
 
