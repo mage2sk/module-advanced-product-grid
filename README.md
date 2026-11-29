@@ -218,7 +218,7 @@ Disabling the module leaves the tables `panth_product_grid_qty_sold` and `panth_
 ## Support
 
 - Product page: [Magento 2 Advanced Product Grid](https://kishansavaliya.com/magento-2-advanced-product-grid.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-advanced-product-grid/issues)
 
