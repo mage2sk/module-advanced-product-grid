@@ -33,14 +33,14 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.8 |
 | Adobe Commerce | 2.4.4 to 2.4.8 |
-| PHP | 8.1, 8.2, 8.3, 8.4 |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 |
 
 Composer constraints on Magento packages: `magento/framework` ^103.0, `magento/module-backend` ^102.0, `magento/module-catalog` ^104.0, `magento/module-catalog-inventory` ^100.4, `magento/module-eav` ^102.1, `magento/module-store` ^101.1, `magento/module-ui` ^101.2.
 
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8
-- PHP 8.1, 8.2, 8.3 or 8.4 (`php: ~8.1.0||~8.2.0||~8.3.0||~8.4.0`)
+- PHP 8.1, 8.2, 8.3 8.4 or 8.5 (`php: ~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0`)
 - `mage2kishan/module-core` ^1.0 (module `Panth_Core`; provides the "Panth Extensions" configuration tab and admin menu)
 - Suggested: `magento/module-inventory-api` (MSI) and `magento/module-configurable-product`; both are optional and the module loads after `Magento_ConfigurableProduct` when it is present
 
